@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aoxinken3.github.io/xinrukouwang/sitemap.xml
